@@ -1,6 +1,6 @@
 # Playbook com certificação: em quais processos a operação depende de uma pessoa só
 
-> Reconstrução com dados fictícios de um tipo de projeto que já construí. Não há conteúdo, telas ou marca de nenhuma empresa. Código escrito com apoio de IA.
+> Reconstrução com dados fictícios de um tipo de projeto que já construí. Não há conteúdo, telas ou marca de nenhuma empresa. O único dado real é o da seção "Resultado na vida real". Código escrito com apoio de IA.
 
 ## Em um minuto
 
@@ -10,7 +10,7 @@ Por isso a certificação aqui não é prêmio. É o dado que mostra onde a oper
 
 ![Cobertura por processo](imagens/cobertura.svg)
 
-No exemplo, três pessoas foram aprovadas em previsão de vendas, mas **o módulo mudou depois da prova**. O certificado caiu, e o processo está sem ninguém atualizado. Um relatório de conclusão mostraria 100%.
+No exemplo, três pessoas foram aprovadas em previsão de vendas, mas **o módulo mudou depois da prova**. O certificado caiu, e o processo está sem ninguém atualizado. Um relatório que só conta conclusões mostraria 3 de 3.
 
 ```mermaid
 flowchart LR
@@ -23,6 +23,10 @@ flowchart LR
   F --> A
   E --> G[Liderança decide quem treinar]
 ```
+
+## Resultado na vida real
+
+Construí um playbook operacional completo, com módulos, áudio, certificação e mapa de acesso para a liderança, usado por **cerca de 30 pessoas**. Os números de cobertura e das provas nesta página são fictícios.
 
 ## O que faz o playbook ser usado
 
