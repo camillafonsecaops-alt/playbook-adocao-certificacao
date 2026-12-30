@@ -1,0 +1,10 @@
+{
+  "modulo": "ciclo-do-lead", "processo": "Passagem de lead", "minimo": 80,
+  "perguntas": [
+    { "id": "P1", "texto": "O lead está no perfil, elogiou o material e não pediu nada. Para onde vai?", "opcoes": ["Qualificado", "Nutrição", "Descartado"], "certa": 1, "porque": "Elogio não é interesse. Está no perfil, então continua sendo nutrido." },
+    { "id": "P2", "texto": "Um lead novo entrou às 17h de sexta. Até quando é a primeira tentativa?", "opcoes": ["Mesma hora", "Fim da segunda-feira", "Quando houver tempo"], "certa": 1, "porque": "O prazo é de um dia útil." },
+    { "id": "P3", "texto": "A cadência acabou sem resposta e a empresa está no perfil. O que fazer?", "opcoes": ["Descartar", "Mover para nutrição", "Começar de novo no dia seguinte"], "certa": 1, "porque": "Silêncio não é recusa, e insistir em seguida desgasta." },
+    { "id": "P4", "texto": "Quem é o dono de um lead qualificado antes de a reunião ser marcada?", "opcoes": ["Vendas", "Pré-vendas", "Marketing"], "certa": 1, "porque": "A passagem só acontece com a reunião marcada." },
+    { "id": "P5", "texto": "A pessoa pediu para não receber mais contato. O que acontece?", "opcoes": ["Nutrição com menos e-mails", "Tentar outro canal", "Descartar e registrar o descadastro"], "certa": 2, "porque": "O pedido encerra o contato em todos os canais." }
+  ]
+}
