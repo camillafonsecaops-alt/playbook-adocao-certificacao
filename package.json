@@ -1,0 +1,8 @@
+{
+  "name": "playbook-adocao-certificacao",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Playbook com certificação: mostra em quais processos a operação depende de poucas pessoas",
+  "engines": { "node": ">=20" },
+  "scripts": { "relatorio": "node relatorio.js", "test": "node --test certificacao.test.js" }
+}

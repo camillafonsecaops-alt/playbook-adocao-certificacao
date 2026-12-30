@@ -1,48 +1,79 @@
-# Playbook operacional com trilha de certificação
+# Playbook com certificação: em quais processos a operação depende de uma pessoa só
 
-> Modelo genérico e anonimizado. Os módulos são exemplos; não há conteúdo, telas ou marca de nenhuma empresa.
+> Reconstrução com dados fictícios de um tipo de projeto que já construí. Não há conteúdo, telas ou marca de nenhuma empresa. Código escrito com apoio de IA.
 
-## Problema
+## Em um minuto
 
-Processo documentado que ninguém consulta. O conhecimento fica com poucas pessoas e a liderança não sabe quem está preparado.
+Playbook costuma ser medido por leitura: quantos abriram, quantos terminaram. Isso não diz nada para a liderança. A pergunta útil é outra: **se a pessoa que sabe isso sair amanhã, o processo para?**
 
-## Desenho
+Por isso a certificação aqui não é prêmio. É o dado que mostra onde a operação está exposta.
+
+![Cobertura por processo](imagens/cobertura.svg)
+
+No exemplo, três pessoas foram aprovadas em previsão de vendas, mas **o módulo mudou depois da prova**. O certificado caiu, e o processo está sem ninguém atualizado. Um relatório de conclusão mostraria 100%.
 
 ```mermaid
 flowchart LR
   A[Módulo por processo] --> B[Leitura ou áudio]
-  B --> C[Exercício do dia a dia]
-  C --> D[Prova curta]
-  D -- aprovado --> E[Certificação]
-  D -- revisar --> B
-  E --> F[Mapa de acesso e domínio para a liderança]
+  B --> C[Prova com situações reais]
+  C -- aprovado --> D[Certificado com validade]
+  C -- rever --> B
+  D --> E[Cobertura por processo]
+  C --> F[Qualidade das perguntas]
+  F --> A
+  E --> G[Liderança decide quem treinar]
 ```
 
-## Estrutura de cada módulo
+## O que faz o playbook ser usado
 
-1. Para que serve e quando usar.
-2. Passo a passo com a regra de cada etapa.
-3. Erros comuns e como resolver.
-4. Quem procurar.
-5. Três a cinco perguntas sobre situações reais.
+- **Um módulo por processo, não por ferramenta.** Ninguém acorda querendo aprender "propriedades do CRM". A pessoa quer saber para onde vai o lead que não respondeu.
+- **Regra, erro comum e a quem perguntar** na mesma página. Veja um módulo completo: [ciclo do lead](modulos/ciclo-do-lead.md) e [sua prova](modulos/ciclo-do-lead.json).
+- **Pergunta de situação, não de memória.** "O lead elogiou e não pediu nada, para onde vai?" mede decisão.
+- **Errou, vê o motivo na hora.** A prova também ensina.
+- **O módulo tem dono e validade.** Mudou o processo, o certificado antigo deixa de valer.
 
-## Exemplo de trilha
+## A prova também é avaliada
 
-| Módulo | Público | Critério de aprovação |
+Quando muita gente erra, a culpa nem sempre é de quem respondeu.
+
+| O que os dados mostram | O que significa | O que faço |
 |---|---|---|
-| Fundamentos do CRM | Todos | 80% na prova |
-| Ciclo do lead | Marketing e pré-vendas | 80% e um caso prático |
-| Oportunidades e previsão | Vendas | 80% e um caso prático |
-| Passagem de bastão | Vendas e atendimento | Caso prático conjunto |
+| Muitos erram, os melhores acertam | O conteúdo não ensinou | Reforçar o módulo |
+| Os melhores erram mais que os piores | A pergunta é ambígua | Reescrever a pergunta |
+| Quase todos acertam | Conhecimento consolidado | Manter |
 
-## Arquitetura sugerida
+No exemplo, a P4 é errada justamente por quem vai melhor no resto. Antes de treinar o time de novo, eu reescreveria a pergunta.
 
-Site estático publicado em hospedagem gerenciada, acesso pela conta corporativa, banco para progresso e provas, e painel para a liderança. Permissão por perfil: cada pessoa vê o próprio resultado.
+## Como medir resultado
 
-## Medir se funciona
+| Pergunta | Indicador | Fonte |
+|---|---|---|
+| A operação está protegida? | Processos cobertos sobre o total | Certificados válidos |
+| O conteúdo resolve? | Dúvidas repetidas por tema | Canal de chamados |
+| Mudou o trabalho? | Erros de preenchimento por quem se certificou, antes e depois | CRM |
 
-Cobertura da trilha, aprovação por módulo, dúvidas repetidas no suporte e erros de preenchimento antes e depois.
+O terceiro é o que importa e o mais difícil. Cruzo com o [índice de saúde do CRM](https://github.com/camillafonsecaops-alt/indice-saude-crm).
 
-## Manutenção
+## Implantar
 
-Cada módulo tem dono e data de revisão. Mudou o processo, o módulo muda junto.
+1. Escolher **três processos** pelo risco, não pela facilidade.
+2. Escrever com quem executa e testar com quem acabou de entrar.
+3. Definir com a liderança quantas pessoas cada processo precisa ter.
+4. Publicar, ouvir dúvidas por 30 dias e corrigir.
+5. Só então abrir os próximos módulos.
+
+Arquitetura: site com acesso pela conta corporativa, banco para progresso e provas, e painel da liderança. Cada pessoa vê o próprio resultado. A liderança vê a cobertura.
+
+## Executar
+
+```bash
+npm run relatorio   # cobertura, qualidade das perguntas e gráfico
+npm test            # 5 testes
+```
+
+Node.js 20 ou mais novo, sem dependências.
+
+## Limites
+
+- Prova mede conhecimento, não prática. Processo crítico pede também um caso acompanhado.
+- Com poucas provas, a leitura das perguntas oscila. Eu esperaria pelo menos 30 antes de decidir.
